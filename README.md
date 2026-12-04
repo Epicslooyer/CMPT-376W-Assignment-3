@@ -20,7 +20,7 @@ python loglens.py --file data/sample_logs.csv --level ERROR
 ```
 
 Expected output:
-```Plaintext
+```text
 Records matching ERROR: 2
 ```
 
@@ -30,7 +30,7 @@ python loglens.py --file data/sample_logs.csv
 ```
 
 Expected output:
-```Plaintext
+```text
 Records matching ALL: 6
 ```
 
