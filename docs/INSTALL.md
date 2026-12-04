@@ -1,24 +1,25 @@
-# How to install LogLens and use it
+# Install and run LogLens
 
-These instructions are for everyone. They should work the same way on every machine, so read through them and do what they say.
+This installation guide explains how to set up and run LogLens from the command line. It is intended for undergraduate computing students and new technical interns who are familiar with basic CSV files and navigating terminals.
 
-## Things you need
+For a higher level overview of LogLens, refer to [LogLens project overview](../README.md)
 
-* Python 3.8 or newer, plus pip.
-* A network connection so LogLens can upload your files for checking.
-* A file containing logs from your computer or a work system.
+## Requirements
+
+- **Python:** Version `3.10` or newer
+- **Dependencies:** None (LogLens only uses standard Python library, do not run `pip install`)
+- **Network access:** Not required (LogLens runs locally and never uploads or modifies your files)
+- **Launcher:** Examples below use `python`. Note that your local machine may use `python3` or `py`
 
 ## Getting the program
 
-Get LogLens from the GitHub website. Look for the green button and download a ZIP. Then extract it. Make sure you are in the right place in the terminal, because you will need that later. Once everything is done, you can install it.
+LogLens does not require a package installation. To set up the project locally:
 
-Run this command:
+1. Get the repository files by cloning the repository or downloading and extracting the files.
+2. Open a terminal and change to the **repository root**, the top-level directory containing `loglens.py`.
+3. Confirm your location by checking that `loglens.py` and `data/` directory are visible in the current working directory. 
 
-pip install loglens
-
-Then move on to the next step.
-
-## Running a check
+## Run LogLens 
 
 First, take a CSV file from your logging system and put it in the project directory. It needs the columns `date`, `severity`, and `details` or the tool might fail. Running it is easy:
 
