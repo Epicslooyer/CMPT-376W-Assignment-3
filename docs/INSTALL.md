@@ -21,11 +21,59 @@ LogLens does not require a package installation. To set up the project locally:
 
 ## Run LogLens 
 
-First, take a CSV file from your logging system and put it in the project directory. It needs the columns `date`, `severity`, and `details` or the tool might fail. Running it is easy:
+All commands must be run from the repository root. The `--file` argument is required and `--level` is optional. 
 
-python loglens.py data/sample_logs.csv
+### 1. Count records matching a specific log level 
 
-For your own files, type `python loglens.py --file /Users/alex/Desktop/system-log.csv --level error`. This will print results when the analysis is over. You can find the example data in the project somewhere.
+Run LogLens on the [sample CSV file](../data/sample_logs.csv) filtered by `ERROR`:
+
+```bash
+python loglens.py --file data/sample_logs.csv --level ERROR
+```
+
+Expected output:
+
+```PlainText
+Records matching ERROR: 2
+```
+
+### 2. Count all records in a file
+
+Get rid of `--level` to count every record in the CSV not dependent of level:
+
+```bash
+python loglens.py --file data/sample_logs.csv
+```
+
+Expected output:
+
+```text
+Records matching ALL: 6
+```
+
+### 3. Run LogLens on your own CSV file
+
+Replace `<path/to/your_log.csv>` with the path to your own CSV file, can be relative or full path:
+
+```bash
+python loglens.py --file <path/to/your_log.csv> --level WARN
+```
+
+To view all supported command-line flags, run:
+
+```bash
+python loglens.py --help
+```
+
+## CSV format 
+
+Before running LogLens on your own log data, check that your CSV meets these requirements:
+
+- **Column headers:** The first row must contain `timestamp`, `level`, and `message` (exact spelling and lowercase).
+- **Accepted log levels:** Values passed to `--level` must be either `INFO`, `WARN`, or `ERROR` exactly in uppercase.
+- **File safety:** LogLens only reads the input file and does not edit, repair, or overwrite your CSV.
+
+For reference example of valid formatting, refer to [sample CSV file](../data/sample_logs.csv)
 
 ## Problems and fixes
 
