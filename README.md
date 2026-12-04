@@ -39,6 +39,12 @@ Run `python loglens.py --help from repository root to view all command line opti
 
 The input should be a CSV file. Log files tend to have fields describing the time and what happened, but LogLens is flexible and will work with whatever columns your monitoring system uses. A small example is included somewhere in this repository.
 
-## Questions
+LogLens requires a valid CSV file with exact column headers and uppercase log levels:
 
-If something doesn't work, just contact the developers or create an issue. Make sure you describe the problem so somebody can help. This is a basic tool, so the instructions should be pretty obvious.
+**Required headers:** `timestamp`, `level`, and `message`
+**Accepted `--level` values:** `INFO`, `WARN`, and `ERROR` (must be uppercase)
+**Arguments:** `--file` is required, and `--level` is optional 
+
+## Privacy and Support
+- **Privacy:** LogLens runs entirely on your local machine. It does not transmit, upload, or store your CSV data to any external machines, and does not alter your input file.
+- **Reporting issues:** Do not attach or post private or sensitive log files in public issues. Instead, share the exact command, error message returned, and a minimal CSV that reproduces your problem. 
