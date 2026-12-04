@@ -2,13 +2,25 @@
 
 LogLens is a local, command line Python Script for counting records in a CSV log file and the ability to filter by log level. Designed for ungraduate computing science students and new technical interns with basic terminal and CSV knowledge, LogLens reads your log files without modifying it and reports record counts. It does not diagnose system failures or repair log entries.
 
-## Requirements and things
+## Requirements
 
-You need Python. Most computers already have it, and version 3.6 or later should be good enough. It works on Windows, Mac, and Linux. Other than that, there is not much to know.
+- **Python**: Version 3.10 or newer. Uses only standard Python library, no need for third party packages or `pip`.
+- **Launcher**: Use `python`, though your system may use `python3` or `py`.
 
-## Get started
+## Quick Start
 
-First, get the project files from GitHub. Then install the program using `pip install log-lens` and run it by typing `loglens`. If you can't make it work, see docs/INSTALL.md. You probably won't need those instructions.
+1. Download or clone repository, extract files if necessary.
+2. Open a terminal and navigate to the repository root directory containing `loglens.py`.
+3. Run LogLens against [sample csv file](data/sample_logs.csv) to count `Error` count:
+
+```bash
+python loglens.py --file data/sample_logs.csv --level ERROR
+```
+
+Expected output:
+```Plaintext
+Records matching Error: 2
+```
 
 ## Using the program
 
