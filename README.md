@@ -22,13 +22,18 @@ Expected output:
 Records matching Error: 2
 ```
 
-## Using the program
+4. Omit optional `--level` flag to count all records in the CSV:
+```bash
+python loglens.py --file data/sample_logs.csv
+```
 
-Run the following command after you have found the correct folder:
+Expected output:
+```Plaintext
+Records matching ALL: 6
+```
 
-`loglens --input mylog.csv --severity error`
+Run `python loglens.py --help from repository root to view all command line options.
 
-The software scans your log, fixes mistakes, and shows you what went wrong. You will see a number once it is finished. You can also run it on real production files without worrying about any side effects.
 
 ## Input format
 
