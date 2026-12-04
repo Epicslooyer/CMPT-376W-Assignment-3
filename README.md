@@ -41,9 +41,9 @@ The input should be a CSV file. Log files tend to have fields describing the tim
 
 LogLens requires a valid CSV file with exact column headers and uppercase log levels:
 
-**Required headers:** `timestamp`, `level`, and `message`
-**Accepted `--level` values:** `INFO`, `WARN`, and `ERROR` (must be uppercase)
-**Arguments:** `--file` is required, and `--level` is optional 
+- **Required headers:** `timestamp`, `level`, and `message`
+- **Accepted `--level` values:** `INFO`, `WARN`, and `ERROR` (must be uppercase)
+- **Arguments:** `--file` is required, and `--level` is optional 
 
 ## Privacy and Support
 - **Privacy:** LogLens runs entirely on your local machine. It does not transmit, upload, or store your CSV data to any external machines, and does not alter your input file.
