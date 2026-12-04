@@ -75,6 +75,14 @@ Before running LogLens on your own log data, check that your CSV meets these req
 
 For reference example of valid formatting, refer to [sample CSV file](../data/sample_logs.csv)
 
-## Problems and fixes
+## Troubleshooting
 
-If you see a "file not found" error, reinstall Python and try again. If the software complains about the CSV, there might be something wrong with your system. If none of this works, open a public GitHub issue and attach your entire original CSV so the team can investigate. Please do not waste the maintainers' time with problems caused by skipped steps.
+- **Missing file or path error**: Confirm the path in `--file` exists and that your terminal is in the repository root (the directory with `loglens.py`).
+- **CSV format or header error**: Check the CSV includes the exact headers `timestamp`, `level`, and `message` and that any `--level` flag uses uppercase `INFO`, `WARN`, or `ERROR`.
+- **Unrecognized `python` command:** Try running same command with `python3` or `py`, also confirm that your installed Python version is `3.10` or newer.
+
+## Reporting an issue
+
+If you encounter an unresolved issue and need to report it:
+- **Do not:** Attach or paste private or sensitive CSV log files into a public issue.
+- **Do:** Include the exact command you ran, full error message returned, and a minimal sanitized CSV example that reproduces the problem. 
